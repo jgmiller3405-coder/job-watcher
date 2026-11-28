@@ -1,15 +1,15 @@
 {
-  "run_time": "2026-11-28T01:40:59Z",
+  "run_time": "2026-11-28T18:58:10Z",
   "first_run_date": "2026-11-25",
   "days_with_success": 4,
-  "open": 28479,
-  "new_today": 52,
-  "removed_today": 63,
+  "open": 28778,
+  "new_today": 69,
+  "removed_today": 188,
   "sources": [
     {
       "name": "jbhunt",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 405
     },
     {
       "name": "carmart",
@@ -39,32 +39,32 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 2896
+      "count": 2889
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 2238
+      "count": 2231
     },
     {
       "name": "abbvie",
       "ok": true,
-      "count": 1997
+      "count": 1993
     },
     {
       "name": "conagra",
       "ok": true,
-      "count": 217
+      "count": 214
     },
     {
       "name": "united",
       "ok": true,
-      "count": 134
+      "count": 123
     },
     {
       "name": "exelon",
       "ok": true,
-      "count": 94
+      "count": 92
     },
     {
       "name": "ulta",
@@ -104,17 +104,17 @@
     {
       "name": "pepsico",
       "ok": true,
-      "count": 2759
+      "count": 2738
     },
     {
       "name": "southwest",
       "ok": true,
-      "count": 20
+      "count": 15
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 128
+      "count": 122
     },
     {
       "name": "matchgroup",
@@ -124,7 +124,7 @@
     {
       "name": "americanexpress",
       "ok": true,
-      "count": 375
+      "count": 359
     },
     {
       "name": "bny",
@@ -134,22 +134,22 @@
     {
       "name": "goldmansachs",
       "ok": true,
-      "count": 962
+      "count": 963
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 961
+      "count": 953
     },
     {
       "name": "nbcuniversal",
       "ok": true,
-      "count": 543
+      "count": 539
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 390
+      "count": 392
     },
     {
       "name": "janestreet",
@@ -179,12 +179,12 @@
     {
       "name": "citizens",
       "ok": true,
-      "count": 451
+      "count": 441
     },
     {
       "name": "cummins",
       "ok": true,
-      "count": 1147
+      "count": 1143
     },
     {
       "name": "ford",
@@ -194,7 +194,7 @@
     {
       "name": "honeywell",
       "ok": true,
-      "count": 1359
+      "count": 1358
     },
     {
       "name": "affirm",
