@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-29T00:02:48Z",
+  "run_time": "2026-11-29T19:14:52Z",
   "first_run_date": "2026-11-25",
   "days_with_success": 5,
-  "open": 28764,
-  "new_today": 8,
-  "removed_today": 23,
+  "open": 28656,
+  "new_today": 37,
+  "removed_today": 161,
   "sources": [
     {
       "name": "jbhunt",
@@ -39,27 +39,27 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 2883
+      "count": 2875
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 2231
+      "count": 2227
     },
     {
       "name": "abbvie",
       "ok": true,
-      "count": 1993
+      "count": 1988
     },
     {
       "name": "conagra",
       "ok": true,
-      "count": 215
+      "count": 214
     },
     {
       "name": "united",
       "ok": true,
-      "count": 125
+      "count": 123
     },
     {
       "name": "exelon",
@@ -94,7 +94,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 927
+      "count": 919
     },
     {
       "name": "tenet",
@@ -104,7 +104,7 @@
     {
       "name": "pepsico",
       "ok": true,
-      "count": 2733
+      "count": 2696
     },
     {
       "name": "southwest",
@@ -114,7 +114,7 @@
     {
       "name": "toyota",
       "ok": true,
-      "count": 122
+      "count": 121
     },
     {
       "name": "matchgroup",
@@ -124,17 +124,17 @@
     {
       "name": "americanexpress",
       "ok": true,
-      "count": 356
+      "count": 337
     },
     {
       "name": "bny",
       "ok": true,
-      "count": 1222
+      "count": 1214
     },
     {
       "name": "goldmansachs",
       "ok": true,
-      "count": 963
+      "count": 958
     },
     {
       "name": "jpmorgan",
@@ -184,17 +184,17 @@
     {
       "name": "cummins",
       "ok": true,
-      "count": 1138
+      "count": 1134
     },
     {
       "name": "ford",
       "ok": true,
-      "count": 866
+      "count": 856
     },
     {
       "name": "honeywell",
       "ok": true,
-      "count": 1358
+      "count": 1362
     },
     {
       "name": "affirm",
