@@ -94,10 +94,28 @@ const JW = (() => {
     update();
   }
 
+  // The "My five areas / All locations" switch on the Today and Market pages.
+  // Calls onChange with "mine" or "" (everywhere), starting with the initial choice.
+  function areaSwitch(mount, initial, onChange) {
+    const buttons = [["mine", "My five areas"], ["", "All locations"]].map(([choice, label]) => {
+      const button = el("button", { type: "button", text: label });
+      button.addEventListener("click", () => select(choice));
+      return [choice, button];
+    });
+    function select(choice) {
+      for (const [value, button] of buttons) button.setAttribute("aria-pressed", String(value === choice));
+      onChange(choice);
+    }
+    mount.replaceChildren(el(
+      "div", { class: "switch", role: "group", "aria-label": "Which locations" }, ...buttons.map(([, b]) => b),
+    ));
+    select(initial);
+  }
+
   offlineNotice();
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").catch((error) => console.warn(error));
   }
 
-  return { data, parseCSV, daysBetween, addDays, shortDate, number, plural, el, postingItem, showError };
+  return { data, parseCSV, daysBetween, addDays, shortDate, number, plural, el, postingItem, showError, areaSwitch };
 })();

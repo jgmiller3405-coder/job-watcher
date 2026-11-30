@@ -16,6 +16,7 @@
     $(`${name}-note`).textContent = postings.length
       ? `${plural(postings.length, "posting")}, ${number(inRole)} in the financial analyst role (listed first).`
       : emptyText;
+    items.replaceChildren();
     let shown = 0;
     const showMore = () => {
       for (const row of postings.slice(shown, shown + PAGE)) {
@@ -25,7 +26,7 @@
       more.hidden = shown >= postings.length;
       more.textContent = `Show more (${number(postings.length - shown)} left)`;
     };
-    more.addEventListener("click", showMore);
+    more.onclick = showMore;
     showMore();
   }
 
@@ -41,12 +42,34 @@
     $("removed-count").textContent = number(status.removed_today);
 
     const firstDay = runDate === status.first_run_date;
-    list("new", rows.filter((r) => r.first_seen === runDate && r.first_run === "false").sort(order),
-      firstDay
+    const latest = {
+      new: rows.filter((r) => r.first_seen === runDate && r.first_run === "false").sort(order),
+      removed: rows.filter((r) => r.removed_date === runDate).sort(order),
+    };
+    const empty = {
+      new: firstDay
         ? "This is the first day of watching. Everything found today was already open, so nothing counts as new yet."
-        : "No new postings in the latest run.");
-    list("removed", rows.filter((r) => r.removed_date === runDate).sort(order),
-      "No postings were removed in the latest run.");
+        : "No new postings in the latest run.",
+      removed: "No postings were removed in the latest run.",
+    };
+    const open = rows.filter((r) => r.status === "open");
+
+    // The big numbers are the status file's counts for all locations. The lists
+    // follow the switch, with the count for the five areas under each number.
+    JW.areaSwitch($("areas"), "mine", (choice) => {
+      const here = (r) => Areas.matches(r.location, choice);
+      for (const [id, postings] of [["open", open], ["new-count", latest.new], ["removed-count", latest.removed]]) {
+        $(`${id}-areas`).textContent = choice
+          ? `all locations · ${number(postings.filter(here).length)} in your areas` : "";
+      }
+      for (const name of ["new", "removed"]) {
+        const none = choice && latest[name].length
+          ? `None of the ${plural(latest[name].length, "posting")} ${name} in the latest run ` +
+            "is in your five areas. Choose “All locations” to see them."
+          : empty[name];
+        list(name, latest[name].filter(here), none);
+      }
+    });
 
     const employers = new Map(rows.map((r) => [r.source, r.employer]));
     const failed = status.sources.filter((s) => !s.ok).length;

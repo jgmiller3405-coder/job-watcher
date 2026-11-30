@@ -9,7 +9,9 @@
     const node = document.getElementById(id);
     node.querySelector("h2").textContent = heading;
     node.querySelector("p").textContent = text;
-    return node.querySelector(".chart");
+    const chart = node.querySelector(".chart");
+    chart.replaceChildren(); // redrawn when the location switch changes
+    return chart;
   }
   const countBy = (rows, key) => {
     const counts = new Map();
@@ -26,9 +28,21 @@
   const percent = (part, whole) => `${Math.round((100 * part) / whole)}%`;
   const oneDecimal = (n) => n.toLocaleString("en-US", { maximumFractionDigits: 1 });
 
-  try {
-    const { status, rows, runDate } = await JW.data();
-    const start = rows.reduce((min, r) => (r.first_seen < min ? r.first_seen : min), runDate);
+  // The choice is remembered in this browser. A first visit shows the whole history.
+  const KEY = "jobwatcher.market-locations";
+  function remembered() {
+    try { return localStorage.getItem(KEY) === "mine" ? "mine" : ""; }
+    catch { return ""; }
+  }
+  function remember(choice) {
+    try { localStorage.setItem(KEY, choice); }
+    catch (error) { console.warn("The choice could not be saved.", error); }
+  }
+
+  function render(status, everything, runDate, choice) {
+    const rows = everything.filter((r) => Areas.matches(r.location, choice));
+    // Dates come from the whole history, so both views cover the same days.
+    const start = everything.reduce((min, r) => (r.first_seen < min ? r.first_seen : min), runDate);
     const dates = Array.from({ length: daysBetween(start, runDate) + 1 }, (_, i) => addDays(start, i));
     const later = dates.length - 1; // days on which something could be new or removed
     const open = rows.filter((r) => r.status === "open");
@@ -38,8 +52,9 @@
     };
 
     document.getElementById("coverage").textContent =
-      `${plural(rows.length, "posting")} tracked from ${start} to ${runDate}, ` +
-      `with a successful run on ${plural(status.days_with_success, "day")}.`;
+      `${plural(rows.length, "posting")}${choice ? " in your five areas" : ""} tracked from ${start} to ${runDate}, ` +
+      `with a successful run on ${plural(status.days_with_success, "day")}.` +
+      (choice ? ` The full history holds ${number(everything.length)}; the numbers below cover only your areas.` : "");
 
     // 1. New postings per day
     const fresh = rows.filter((r) => r.first_run === "false");
@@ -142,6 +157,14 @@
       `${open.length - named.length === 1 ? "is" : "are"} left out.`,
     );
     Charts.bars(chart, places, { label: "Top locations among open postings" });
+  }
+
+  try {
+    const { status, rows, runDate } = await JW.data();
+    JW.areaSwitch(document.getElementById("areas"), remembered(), (choice) => {
+      remember(choice);
+      render(status, rows, runDate, choice);
+    });
   } catch (error) {
     document.getElementById("coverage").textContent = "";
     JW.showError(error);

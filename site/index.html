@@ -23,12 +23,13 @@
   <main>
     <h1>Today</h1>
     <p class="sub" id="run-time">Loading…</p>
+    <div class="row" id="areas"></div>
 
     <div class="tiles">
       <div class="tile"><div class="label">Days with a successful run</div><div class="value" id="days">–</div></div>
-      <div class="tile"><div class="label">Open postings</div><div class="value" id="open">–</div></div>
-      <div class="tile"><div class="label">New today</div><div class="value" id="new-count">–</div></div>
-      <div class="tile"><div class="label">Removed today</div><div class="value" id="removed-count">–</div></div>
+      <div class="tile"><div class="label">Open postings</div><div class="value" id="open">–</div><div class="hint" id="open-areas"></div></div>
+      <div class="tile"><div class="label">New today</div><div class="value" id="new-count">–</div><div class="hint" id="new-count-areas"></div></div>
+      <div class="tile"><div class="label">Removed today</div><div class="value" id="removed-count">–</div><div class="hint" id="removed-count-areas"></div></div>
     </div>
 
     <section class="card">
@@ -52,6 +53,7 @@
     </section>
   </main>
   <script src="common.js"></script>
+  <script src="areas.js"></script>
   <script src="today.js"></script>
 </body>
 </html>
