@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-05T01:24:08Z",
+  "run_time": "2026-12-05T19:15:32Z",
   "first_run_date": "2026-11-25",
   "days_with_success": 11,
-  "open": 28487,
-  "new_today": 295,
-  "removed_today": 202,
+  "open": 28270,
+  "new_today": 325,
+  "removed_today": 451,
   "sources": [
     {
       "name": "jbhunt",
@@ -39,22 +39,22 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 3082
+      "count": 3096
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 2189
+      "count": 2181
     },
     {
       "name": "abbvie",
       "ok": true,
-      "count": 2058
+      "count": 2047
     },
     {
       "name": "conagra",
       "ok": true,
-      "count": 216
+      "count": 214
     },
     {
       "name": "united",
@@ -64,7 +64,7 @@
     {
       "name": "exelon",
       "ok": true,
-      "count": 94
+      "count": 88
     },
     {
       "name": "ulta",
@@ -104,17 +104,17 @@
     {
       "name": "pepsico",
       "ok": true,
-      "count": 2765
+      "count": 2736
     },
     {
       "name": "southwest",
       "ok": true,
-      "count": 28
+      "count": 17
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 123
+      "count": 112
     },
     {
       "name": "matchgroup",
@@ -124,27 +124,27 @@
     {
       "name": "americanexpress",
       "ok": true,
-      "count": 361
+      "count": 349
     },
     {
       "name": "bny",
       "ok": true,
-      "count": 1178
+      "count": 1164
     },
     {
       "name": "goldmansachs",
       "ok": true,
-      "count": 935
+      "count": 936
     },
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 916
+      "count": 914
     },
     {
       "name": "nbcuniversal",
       "ok": true,
-      "count": 538
+      "count": 462
     },
     {
       "name": "datadog",
@@ -159,7 +159,7 @@
     {
       "name": "mongodb",
       "ok": true,
-      "count": 433
+      "count": 432
     },
     {
       "name": "nytimes",
@@ -179,27 +179,27 @@
     {
       "name": "citizens",
       "ok": true,
-      "count": 450
+      "count": 416
     },
     {
       "name": "cummins",
       "ok": true,
-      "count": 1070
+      "count": 1065
     },
     {
       "name": "ford",
       "ok": true,
-      "count": 878
+      "count": 872
     },
     {
       "name": "honeywell",
       "ok": true,
-      "count": 1295
+      "count": 1293
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 226
+      "count": 225
     },
     {
       "name": "coinbase",
@@ -214,7 +214,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 182
+      "count": 181
     },
     {
       "name": "sofi",
