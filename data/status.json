@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-05T19:15:32Z",
+  "run_time": "2026-12-06T00:34:51Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 11,
-  "open": 28270,
-  "new_today": 325,
-  "removed_today": 451,
+  "days_with_success": 12,
+  "open": 28255,
+  "new_today": 9,
+  "removed_today": 28,
   "sources": [
     {
       "name": "jbhunt",
@@ -29,7 +29,7 @@
     {
       "name": "hallmark",
       "ok": true,
-      "count": 453
+      "count": 452
     },
     {
       "name": "commercebank",
@@ -39,22 +39,22 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 3096
+      "count": 3093
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 2181
+      "count": 2184
     },
     {
       "name": "abbvie",
       "ok": true,
-      "count": 2047
+      "count": 2045
     },
     {
       "name": "conagra",
       "ok": true,
-      "count": 214
+      "count": 216
     },
     {
       "name": "united",
@@ -104,7 +104,7 @@
     {
       "name": "pepsico",
       "ok": true,
-      "count": 2736
+      "count": 2725
     },
     {
       "name": "southwest",
@@ -129,7 +129,7 @@
     {
       "name": "bny",
       "ok": true,
-      "count": 1164
+      "count": 1163
     },
     {
       "name": "goldmansachs",
@@ -144,7 +144,7 @@
     {
       "name": "nbcuniversal",
       "ok": true,
-      "count": 462
+      "count": 464
     },
     {
       "name": "datadog",
@@ -184,7 +184,7 @@
     {
       "name": "cummins",
       "ok": true,
-      "count": 1065
+      "count": 1062
     },
     {
       "name": "ford",
@@ -199,7 +199,7 @@
     {
       "name": "affirm",
       "ok": true,
-      "count": 225
+      "count": 226
     },
     {
       "name": "coinbase",
@@ -214,7 +214,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 181
+      "count": 179
     },
     {
       "name": "sofi",
