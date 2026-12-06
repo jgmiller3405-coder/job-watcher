@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-06T00:34:51Z",
+  "run_time": "2026-12-06T19:17:05Z",
   "first_run_date": "2026-11-25",
   "days_with_success": 12,
-  "open": 28255,
-  "new_today": 9,
-  "removed_today": 28,
+  "open": 28196,
+  "new_today": 47,
+  "removed_today": 130,
   "sources": [
     {
       "name": "jbhunt",
@@ -39,17 +39,17 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 3093
+      "count": 3083
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 2184
+      "count": 2176
     },
     {
       "name": "abbvie",
       "ok": true,
-      "count": 2045
+      "count": 2046
     },
     {
       "name": "conagra",
@@ -64,7 +64,7 @@
     {
       "name": "exelon",
       "ok": true,
-      "count": 88
+      "count": 87
     },
     {
       "name": "ulta",
@@ -94,7 +94,7 @@
     {
       "name": "texasinstruments",
       "ok": true,
-      "count": 876
+      "count": 875
     },
     {
       "name": "tenet",
@@ -104,17 +104,17 @@
     {
       "name": "pepsico",
       "ok": true,
-      "count": 2725
+      "count": 2705
     },
     {
       "name": "southwest",
       "ok": true,
-      "count": 17
+      "count": 16
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 112
+      "count": 111
     },
     {
       "name": "matchgroup",
@@ -124,17 +124,17 @@
     {
       "name": "americanexpress",
       "ok": true,
-      "count": 349
+      "count": 339
     },
     {
       "name": "bny",
       "ok": true,
-      "count": 1163
+      "count": 1162
     },
     {
       "name": "goldmansachs",
       "ok": true,
-      "count": 936
+      "count": 935
     },
     {
       "name": "jpmorgan",
@@ -179,7 +179,7 @@
     {
       "name": "citizens",
       "ok": true,
-      "count": 416
+      "count": 421
     },
     {
       "name": "cummins",
@@ -189,12 +189,12 @@
     {
       "name": "ford",
       "ok": true,
-      "count": 872
+      "count": 864
     },
     {
       "name": "honeywell",
       "ok": true,
-      "count": 1293
+      "count": 1289
     },
     {
       "name": "affirm",
@@ -224,7 +224,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 750
+      "count": 751
     },
     {
       "name": "plaid",
