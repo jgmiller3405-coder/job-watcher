@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-06T19:17:05Z",
+  "run_time": "2026-12-07T00:41:02Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 12,
-  "open": 28196,
-  "new_today": 47,
-  "removed_today": 130,
+  "days_with_success": 13,
+  "open": 28149,
+  "new_today": 8,
+  "removed_today": 57,
   "sources": [
     {
       "name": "jbhunt",
@@ -29,7 +29,7 @@
     {
       "name": "hallmark",
       "ok": true,
-      "count": 452
+      "count": 451
     },
     {
       "name": "commercebank",
@@ -39,22 +39,22 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 3083
+      "count": 3078
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 2176
+      "count": 2173
     },
     {
       "name": "abbvie",
       "ok": true,
-      "count": 2046
+      "count": 2048
     },
     {
       "name": "conagra",
       "ok": true,
-      "count": 216
+      "count": 217
     },
     {
       "name": "united",
@@ -104,7 +104,7 @@
     {
       "name": "pepsico",
       "ok": true,
-      "count": 2705
+      "count": 2694
     },
     {
       "name": "southwest",
@@ -114,7 +114,7 @@
     {
       "name": "toyota",
       "ok": true,
-      "count": 111
+      "count": 112
     },
     {
       "name": "matchgroup",
@@ -124,7 +124,7 @@
     {
       "name": "americanexpress",
       "ok": true,
-      "count": 339
+      "count": 338
     },
     {
       "name": "bny",
@@ -139,7 +139,7 @@
     {
       "name": "jpmorgan",
       "ok": true,
-      "count": 914
+      "count": 909
     },
     {
       "name": "nbcuniversal",
@@ -184,17 +184,17 @@
     {
       "name": "cummins",
       "ok": true,
-      "count": 1062
+      "count": 1049
     },
     {
       "name": "ford",
       "ok": true,
-      "count": 864
+      "count": 851
     },
     {
       "name": "honeywell",
       "ok": true,
-      "count": 1289
+      "count": 1290
     },
     {
       "name": "affirm",
