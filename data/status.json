@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-17T00:38:13Z",
+  "run_time": "2026-12-17T17:13:59Z",
   "first_run_date": "2026-11-25",
   "days_with_success": 23,
-  "open": 26987,
-  "new_today": 253,
-  "removed_today": 152,
+  "open": 27010,
+  "new_today": 567,
+  "removed_today": 493,
   "sources": [
     {
       "name": "jbhunt",
@@ -14,22 +14,22 @@
     {
       "name": "carmart",
       "ok": true,
-      "count": 22
+      "count": 24
     },
     {
       "name": "garmin",
-      "ok": true,
-      "count": 410
+      "ok": false,
+      "count": 0
     },
     {
       "name": "hrblock",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "count": 0
     },
     {
       "name": "hallmark",
       "ok": true,
-      "count": 423
+      "count": 417
     },
     {
       "name": "commercebank",
@@ -39,57 +39,57 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 3308
+      "count": 3325
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 2084
+      "count": 2080
     },
     {
       "name": "abbvie",
       "ok": true,
-      "count": 2104
+      "count": 2122
     },
     {
       "name": "conagra",
       "ok": true,
-      "count": 237
+      "count": 232
     },
     {
       "name": "united",
       "ok": true,
-      "count": 72
+      "count": 76
     },
     {
       "name": "exelon",
-      "ok": true,
-      "count": 108
+      "ok": false,
+      "count": 0
     },
     {
       "name": "ulta",
-      "ok": true,
-      "count": 19
+      "ok": false,
+      "count": 0
     },
     {
       "name": "drw",
       "ok": true,
-      "count": 143
+      "count": 142
     },
     {
       "name": "imc",
       "ok": true,
-      "count": 137
+      "count": 136
     },
     {
       "name": "jumptrading",
       "ok": true,
-      "count": 58
+      "count": 57
     },
     {
       "name": "williamblair",
       "ok": true,
-      "count": 57
+      "count": 58
     },
     {
       "name": "texasinstruments",
@@ -99,22 +99,22 @@
     {
       "name": "tenet",
       "ok": true,
-      "count": 1932
+      "count": 1924
     },
     {
       "name": "pepsico",
-      "ok": true,
-      "count": 2827
+      "ok": false,
+      "count": 0
     },
     {
       "name": "southwest",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 102
+      "count": 95
     },
     {
       "name": "matchgroup",
@@ -124,17 +124,17 @@
     {
       "name": "americanexpress",
       "ok": true,
-      "count": 373
+      "count": 398
     },
     {
       "name": "bny",
       "ok": true,
-      "count": 1087
+      "count": 1086
     },
     {
       "name": "goldmansachs",
       "ok": true,
-      "count": 897
+      "count": 909
     },
     {
       "name": "jpmorgan",
@@ -144,32 +144,32 @@
     {
       "name": "nbcuniversal",
       "ok": true,
-      "count": 450
+      "count": 444
     },
     {
       "name": "datadog",
       "ok": true,
-      "count": 400
+      "count": 403
     },
     {
       "name": "janestreet",
       "ok": true,
-      "count": 217
+      "count": 216
     },
     {
       "name": "mongodb",
       "ok": true,
-      "count": 448
+      "count": 453
     },
     {
       "name": "nytimes",
       "ok": true,
-      "count": 121
+      "count": 122
     },
     {
       "name": "oscar",
       "ok": true,
-      "count": 165
+      "count": 168
     },
     {
       "name": "spotify",
@@ -179,42 +179,42 @@
     {
       "name": "citizens",
       "ok": true,
-      "count": 508
+      "count": 513
     },
     {
       "name": "cummins",
       "ok": true,
-      "count": 1041
+      "count": 1048
     },
     {
       "name": "ford",
       "ok": true,
-      "count": 839
+      "count": 842
     },
     {
       "name": "honeywell",
       "ok": true,
-      "count": 1223
+      "count": 1215
     },
     {
       "name": "affirm",
       "ok": true,
-      "count": 218
+      "count": 216
     },
     {
       "name": "coinbase",
       "ok": true,
-      "count": 224
+      "count": 225
     },
     {
       "name": "point72",
       "ok": true,
-      "count": 197
+      "count": 199
     },
     {
       "name": "robinhood",
       "ok": true,
-      "count": 211
+      "count": 213
     },
     {
       "name": "sofi",
@@ -224,7 +224,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 738
+      "count": 740
     },
     {
       "name": "plaid",
@@ -234,17 +234,17 @@
     {
       "name": "ramp",
       "ok": true,
-      "count": 186
+      "count": 183
     },
     {
       "name": "palantir",
       "ok": true,
-      "count": 312
+      "count": 314
     },
     {
       "name": "experian",
       "ok": true,
-      "count": 413
+      "count": 411
     },
     {
       "name": "servicenow",
