@@ -95,6 +95,12 @@ SOURCES: tuple[Source, ...] = (
     Source("palantir", "Palantir", "lever", "palantir"),
     Source("experian", "Experian", "smartrecruiters", "Experian"),
     Source("servicenow", "ServiceNow", "smartrecruiters", "ServiceNow"),
+    # Added for the Kate page: Kansas City employers and other large hirers
+    _workday("chrobinson", "C.H. Robinson", "chrobinson", 5, "CHRobinson"),
+    _workday("umb", "UMB Bank", "umb", 1, "UMBExternal"),
+    _workday("hyvee", "Hy-Vee", "hyvee", 1, "HyVeeCareers"),
+    _workday("epiq", "Epiq", "epiqsystems", 503, "Epiq_Careers"),
+    _workday("nationwide", "Nationwide", "nationwide", 1, "Nationwide_Career"),
 )
 
 BY_KEY: dict[str, Source] = {source.key: source for source in SOURCES}

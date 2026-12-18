@@ -122,6 +122,11 @@ Chicago, Dallas–Fort Worth, and New York) plus others hiring financial analyst
 | `palantir` | Palantir | Lever | `palantir` | Other |
 | `experian` | Experian | SmartRecruiters | `Experian` | Other |
 | `servicenow` | ServiceNow | SmartRecruiters | `ServiceNow` | Other |
+| `chrobinson` | C.H. Robinson | Workday | `CHRobinson` | Kansas City (Kate page) |
+| `umb` | UMB Bank | Workday | `UMBExternal` | Kansas City (Kate page) |
+| `hyvee` | Hy-Vee | Workday | `HyVeeCareers` | Kansas City (Kate page) |
+| `epiq` | Epiq | Workday | `Epiq_Careers` | Kansas City (Kate page) |
+| `nationwide` | Nationwide | Workday | `Nationwide_Career` | Kansas City (Kate page) |
 
 All boards return JSON without a login. iCIMS and Phenom boards are read through
 the employer's own career site, which those systems run.
