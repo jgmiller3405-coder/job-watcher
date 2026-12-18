@@ -172,6 +172,7 @@ Columns a board does not provide are empty:
 | Today (`index.html`) | last run time, the four counts, new and removed postings, source status |
 | Browse (`browse.html`) | open postings with role switch, filters, title search, sort, apply links, and a shortlist saved in the browser |
 | Market (`market.html`) | six findings computed in the browser from the history file |
+| Kate (`kate.html`) | entry-level sales and marketing postings around Kansas City, filtered in the browser from the history file |
 
 All three pages can narrow to five areas: Northwest Arkansas and the Kansas
 City, Chicago, Dallas–Fort Worth, and New York City metros.
@@ -222,6 +223,7 @@ opens with the last data it loaded.
 | `site/browse.html`, `site/browse.js` | Browse page |
 | `site/areas.js` | the five location areas used by all three pages |
 | `site/market.html`, `site/market.js` | Market page |
+| `site/kate.html`, `site/kate.js` | Kate page |
 | `site/charts.js` | draws the charts |
 | `site/common.js` | loads the data and builds shared elements |
 | `site/style.css` | the shared fonts, colors, and layout |

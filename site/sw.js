@@ -2,9 +2,9 @@
 // fallback that lets the site open offline with the last data it loaded.
 "use strict";
 
-const CACHE = "job-watcher-v1";
+const CACHE = "job-watcher-v2";
 const FILES = [
-  "./", "index.html", "browse.html", "market.html", "style.css", "common.js", "today.js",
+  "./", "index.html", "browse.html", "market.html", "kate.html", "kate.js", "style.css", "common.js", "today.js",
   "areas.js", "browse.js", "charts.js", "market.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "data/status.json", "data/history.csv",
 ];

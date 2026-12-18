@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kate · Job Watcher</title>
+  <meta name="description" content="Entry-level sales and marketing openings around Kansas City.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="theme-color" content="#1b64be">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav" aria-label="Main">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">Job Watcher</a>
+      <a href="index.html">Today</a>
+      <a href="browse.html">Browse</a>
+      <a href="market.html">Market</a>
+      <a href="kate.html" aria-current="page">Kate</a>
+    </div>
+  </nav>
+  <main>
+    <h1>Kate</h1>
+    <p class="sub" id="run-time">Loading…</p>
+    <p class="hint">Entry-level sales and marketing postings in Kansas City, KS and MO, Overland Park, and the towns around them, from the employers on the watch list. Seniority is judged from the title, so a few postings may be mislabeled.</p>
+
+    <div class="tiles">
+      <div class="tile"><div class="label">Open postings</div><div class="value" id="open">–</div></div>
+      <div class="tile"><div class="label">New today</div><div class="value" id="new-count">–</div></div>
+      <div class="tile"><div class="label">Removed today</div><div class="value" id="removed-count">–</div></div>
+      <div class="tile"><div class="label">Employers hiring</div><div class="value" id="employers">–</div></div>
+    </div>
+
+    <section class="card">
+      <h2>New postings in the latest run</h2>
+      <p class="hint" id="new-note"></p>
+      <ul class="postings" id="new-list"></ul>
+      <button class="button" id="new-more" hidden></button>
+    </section>
+
+    <section class="card">
+      <h2>All open postings</h2>
+      <p class="hint" id="open-note"></p>
+      <ul class="postings" id="open-list"></ul>
+      <button class="button" id="open-more" hidden></button>
+    </section>
+
+    <section class="card">
+      <h2>Removed postings in the latest run</h2>
+      <p class="hint" id="removed-note"></p>
+      <ul class="postings" id="removed-list"></ul>
+      <button class="button" id="removed-more" hidden></button>
+    </section>
+  </main>
+  <script src="common.js"></script>
+  <script src="kate.js"></script>
+</body>
+</html>
