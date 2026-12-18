@@ -24,10 +24,13 @@
   const NOT_THE_WORK = /\b(engineer\w*|developer|artist|designer|videographer|audio|analyst|administrator|tailor|alterations?|fitter|financial advisor|relationship manager|consultant|product manager)\b/i;
 
 
+  // Only full-time, paid work: no part-time, on-call, temporary, seasonal or unpaid roles.
+  const NOT_FULL_TIME = /\b(part[- ]?time|on[- ]call|flexible|per diem|temp(?:orary)?|seasonal|intern(?:ship)?|volunteer|unpaid|commission[- ]only|contractor)\b/i;
+
   const entryLevel = (r) => {
     const text = `${r.title} ${r.department}`;
     return AREA.test(r.location) && SALES_MARKETING.test(text) &&
-      !TOO_SENIOR.test(r.title) && !NOT_THE_WORK.test(r.title);
+      !TOO_SENIOR.test(r.title) && !NOT_FULL_TIME.test(`${r.title} ${r.department}`) && !NOT_THE_WORK.test(r.title);
   };
 
   const kind = (r) => /marketing|brand|social media|advertis|public relations|communications|copywrit|content/i
