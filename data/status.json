@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-26T16:52:18Z",
+  "run_time": "2026-12-27T17:24:07Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 32,
-  "open": 26651,
-  "new_today": 9,
-  "removed_today": 89,
+  "days_with_success": 33,
+  "open": 26620,
+  "new_today": 8,
+  "removed_today": 43,
   "sources": [
     {
       "name": "jbhunt",
@@ -39,27 +39,27 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 3292
+      "count": 3279
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 2028
+      "count": 2029
     },
     {
       "name": "abbvie",
       "ok": true,
-      "count": 2136
+      "count": 2137
     },
     {
       "name": "conagra",
       "ok": true,
-      "count": 232
+      "count": 229
     },
     {
       "name": "united",
       "ok": true,
-      "count": 139
+      "count": 136
     },
     {
       "name": "exelon",
@@ -109,7 +109,7 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 14
+      "count": 12
     },
     {
       "name": "toyota",
@@ -124,12 +124,12 @@
     {
       "name": "americanexpress",
       "ok": true,
-      "count": 306
+      "count": 298
     },
     {
       "name": "bny",
       "ok": true,
-      "count": 1092
+      "count": 1090
     },
     {
       "name": "goldmansachs",
@@ -179,7 +179,7 @@
     {
       "name": "citizens",
       "ok": true,
-      "count": 483
+      "count": 482
     },
     {
       "name": "cummins",
@@ -189,12 +189,12 @@
     {
       "name": "ford",
       "ok": true,
-      "count": 744
+      "count": 741
     },
     {
       "name": "honeywell",
       "ok": true,
-      "count": 1194
+      "count": 1195
     },
     {
       "name": "affirm",
@@ -214,7 +214,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 217
+      "count": 218
     },
     {
       "name": "sofi",
@@ -224,7 +224,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 721
+      "count": 722
     },
     {
       "name": "plaid",
@@ -244,7 +244,7 @@
     {
       "name": "experian",
       "ok": true,
-      "count": 367
+      "count": 366
     },
     {
       "name": "servicenow",
@@ -253,13 +253,13 @@
     },
     {
       "name": "chrobinson",
-      "ok": true,
-      "count": 104
+      "ok": false,
+      "count": 0
     },
     {
       "name": "umb",
-      "ok": true,
-      "count": 127
+      "ok": false,
+      "count": 0
     },
     {
       "name": "hyvee",
@@ -268,8 +268,8 @@
     },
     {
       "name": "epiq",
-      "ok": true,
-      "count": 68
+      "ok": false,
+      "count": 0
     },
     {
       "name": "nationwide",
