@@ -1,10 +1,10 @@
 {
-  "run_time": "2027-01-02T00:13:42Z",
+  "run_time": "2027-01-02T17:25:40Z",
   "first_run_date": "2026-11-25",
   "days_with_success": 39,
-  "open": 25571,
-  "new_today": 5,
-  "removed_today": 15,
+  "open": 25489,
+  "new_today": 10,
+  "removed_today": 107,
   "sources": [
     {
       "name": "jbhunt",
@@ -39,17 +39,17 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 3093
+      "count": 3081
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 1933
+      "count": 1926
     },
     {
       "name": "abbvie",
       "ok": true,
-      "count": 2063
+      "count": 2058
     },
     {
       "name": "conagra",
@@ -59,7 +59,7 @@
     {
       "name": "united",
       "ok": true,
-      "count": 136
+      "count": 133
     },
     {
       "name": "exelon",
@@ -109,12 +109,12 @@
     {
       "name": "southwest",
       "ok": true,
-      "count": 41
+      "count": 16
     },
     {
       "name": "toyota",
       "ok": true,
-      "count": 76
+      "count": 75
     },
     {
       "name": "matchgroup",
@@ -124,7 +124,7 @@
     {
       "name": "americanexpress",
       "ok": true,
-      "count": 245
+      "count": 241
     },
     {
       "name": "bny",
@@ -149,7 +149,7 @@
     {
       "name": "datadog",
       "ok": true,
-      "count": 373
+      "count": 378
     },
     {
       "name": "janestreet",
@@ -179,22 +179,22 @@
     {
       "name": "citizens",
       "ok": true,
-      "count": 381
+      "count": 356
     },
     {
       "name": "cummins",
       "ok": true,
-      "count": 908
+      "count": 907
     },
     {
       "name": "ford",
       "ok": true,
-      "count": 695
+      "count": 693
     },
     {
       "name": "honeywell",
       "ok": true,
-      "count": 1092
+      "count": 1091
     },
     {
       "name": "affirm",
@@ -204,7 +204,7 @@
     {
       "name": "coinbase",
       "ok": true,
-      "count": 211
+      "count": 210
     },
     {
       "name": "point72",
