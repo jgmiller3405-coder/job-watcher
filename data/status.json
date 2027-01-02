@@ -1,15 +1,15 @@
 {
-  "run_time": "2027-01-01T18:52:51Z",
+  "run_time": "2027-01-02T00:13:42Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 38,
-  "open": 25580,
-  "new_today": 149,
-  "removed_today": 229,
+  "days_with_success": 39,
+  "open": 25571,
+  "new_today": 5,
+  "removed_today": 15,
   "sources": [
     {
       "name": "jbhunt",
-      "ok": true,
-      "count": 348
+      "ok": false,
+      "count": 0
     },
     {
       "name": "carmart",
@@ -39,12 +39,12 @@
     {
       "name": "oracle",
       "ok": true,
-      "count": 3102
+      "count": 3093
     },
     {
       "name": "abbott",
       "ok": true,
-      "count": 1931
+      "count": 1933
     },
     {
       "name": "abbvie",
@@ -59,7 +59,7 @@
     {
       "name": "united",
       "ok": true,
-      "count": 137
+      "count": 136
     },
     {
       "name": "exelon",
@@ -129,7 +129,7 @@
     {
       "name": "bny",
       "ok": true,
-      "count": 1069
+      "count": 1068
     },
     {
       "name": "goldmansachs",
@@ -214,7 +214,7 @@
     {
       "name": "robinhood",
       "ok": true,
-      "count": 200
+      "count": 201
     },
     {
       "name": "sofi",
@@ -224,7 +224,7 @@
     {
       "name": "stripe",
       "ok": true,
-      "count": 717
+      "count": 716
     },
     {
       "name": "plaid",
@@ -253,13 +253,13 @@
     },
     {
       "name": "chrobinson",
-      "ok": true,
-      "count": 97
+      "ok": false,
+      "count": 0
     },
     {
       "name": "umb",
-      "ok": true,
-      "count": 124
+      "ok": false,
+      "count": 0
     },
     {
       "name": "hyvee",
